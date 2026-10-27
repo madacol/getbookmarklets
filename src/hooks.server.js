@@ -1,14 +1,13 @@
-import { sql } from './lib/server/db';
+import { sql } from '#lib/server/db.js';
 
-/** @type {import('@sveltejs/kit').Handle} */
-export async function handle({ event, resolve }) {
+/** @type {import('@sveltejs/kit/hooks').Handle} */
+export const handle = async ({ event, resolve }) => {
     const request_start_time = Date.now();
 
     const method = event.request.method;
     const path = event.url.pathname;
-    const params = Object.fromEntries(event.url.searchParams);
-    const headers = Object.fromEntries(event.request.headers);
-    const request_clone = event.request.clone();
+    const params = Object.fromEntries([...event.url.searchParams].map(([name, value]) => [name, /password|secret|token|session|authorization|api.?key/i.test(name) ? '[REDACTED]' : value]));
+    const headers = Object.fromEntries([...event.request.headers].filter(([name]) => ['accept', 'content-type', 'host', 'origin', 'user-agent', 'sec-fetch-site'].includes(name)));
 
     /*********************/
 
@@ -19,16 +18,6 @@ export async function handle({ event, resolve }) {
     // exit if route is not found
     if (response.status === 404) {
         return response;
-    }
-
-    let body = null;
-    if (response.status >= 500 || !path.startsWith('/login')) {
-        body = await request_clone.text();
-    }
-
-    let response_body = null;
-    if (response.status >= 300) {
-        response_body = await response.clone().text();
     }
 
     // get response time in milliseconds
@@ -51,8 +40,8 @@ export async function handle({ event, resolve }) {
             ${params},
             ${headers},
             ${event.locals.user},
-            ${body},
-            ${response_body},
+            ${null},
+            ${null},
             ${response_time},
             ${response.status}
         ) RETURNING log_id
@@ -60,4 +49,4 @@ export async function handle({ event, resolve }) {
     `;
 
     return response;
-}
+};

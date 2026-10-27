@@ -47,7 +47,7 @@
 
         languageLoading = true;
         try {
-            const { typescriptCodeIntelligence } = await import('$lib/editor/typescriptCodeIntelligence.js');
+            const { typescriptCodeIntelligence } = await import('#lib/editor/typescriptCodeIntelligence.js');
             editor?.dispatch({
                 effects: languageCompartment.reconfigure(typescriptCodeIntelligence())
             });

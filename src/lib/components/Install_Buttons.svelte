@@ -1,6 +1,6 @@
 <script>
-    import { getScriptMetadata } from "$lib";
-    import LinkButton from "$lib/components/LinkButton.svelte";
+    import { getScriptMetadata } from "#lib";
+    import LinkButton from "#lib/components/LinkButton.svelte";
     import { untrack } from "svelte";
 
     /**

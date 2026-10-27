@@ -10,7 +10,7 @@ describe('signal route', () => {
         const sql = vi.fn().mockResolvedValue({ rows: [] });
         const source_url = 'data:text/javascript,alert(%22changed%22)';
 
-        vi.doMock('$lib/server/db', () => ({ sql }));
+        vi.doMock('#lib/server/db.js', () => ({ sql }));
 
         const { POST } = await import('./[...rest]/+server.js');
         const response = await POST(/** @type {any} */ ({
@@ -29,7 +29,7 @@ describe('signal route', () => {
 
     it('keeps legacy signals as no-op success responses', async () => {
         const sql = vi.fn();
-        vi.doMock('$lib/server/db', () => ({ sql }));
+        vi.doMock('#lib/server/db.js', () => ({ sql }));
 
         const { POST } = await import('./[...rest]/+server.js');
         const response = await POST(/** @type {any} */ ({

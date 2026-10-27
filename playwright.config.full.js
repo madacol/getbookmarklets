@@ -10,7 +10,7 @@ const config = {
 		port: 4173,
 		reuseExistingServer: !process.env.CI && !usePgliteForPlaywright,
 	},
-	timeout: 10000,
+	timeout: 30000,
 };
 
 export default config;

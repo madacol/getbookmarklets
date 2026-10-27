@@ -1,5 +1,5 @@
-import { checkPermissions_MW } from "$lib/server/checkPermissions_MW";
-import { sql } from "$lib/server/db";
+import { checkPermissions_MW } from "#lib/server/checkPermissions_MW.js";
+import { sql } from "#lib/server/db.js";
 
 export const load = checkPermissions_MW(
     'read_users',

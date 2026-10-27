@@ -1,4 +1,7 @@
 .svelte-kit/**
 .svelte-kit-test/**
+.svelte-kit-security-*/**
 .pglite/**
 .vercel/**
+.env.bookmarklets-auth
+.env.bookmarklets-local

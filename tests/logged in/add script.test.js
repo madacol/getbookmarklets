@@ -296,7 +296,9 @@ test('content changed signal marks accepted script as needs_review', async ({ pa
         VALUES (${source_url}, ${'accepted'}, ${'0'.repeat(64)})
     `;
 
-    const response = await page.request.post(`/signal/content-changed/${encodeURIComponent(source_url)}`);
+    const response = await page.request.post(`/signal/content-changed/${encodeURIComponent(source_url)}`, {
+        headers: { Origin: new URL(page.url()).origin }
+    });
     expect(response.status()).toBe(200);
 
     const {rows: [script]} = await sql`

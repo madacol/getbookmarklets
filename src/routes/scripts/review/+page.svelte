@@ -1,6 +1,6 @@
 <script>
-    import Script from "$lib/components/Script.svelte";
-    import { createBrowserScriptContentHash } from "$lib/scriptLoader.js";
+    import Script from "#lib/components/Script.svelte";
+    import { createBrowserScriptContentHash } from "#lib/scriptLoader.js";
 
     /**
      * @typedef {{

@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 import { spawn } from 'node:child_process';
+import { dirname } from 'node:path';
 
 const port = process.env.PORT || '4173';
-const nodeBinDir = '/home/mada/.nvm/versions/node/v24.2.0/bin';
+const nodeBinDir = dirname(process.execPath);
 const env = {
     ...process.env,
     PGLITE_DB: process.env.PGLITE_DB || '.pglite/getbookmarklets-local',

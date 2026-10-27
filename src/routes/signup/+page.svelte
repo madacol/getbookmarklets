@@ -1,7 +1,7 @@
 <script>
-    import Input from '$lib/components/Input.svelte'
-    import PrimaryButton from '$lib/components/PrimaryButton.svelte'
-    import { PASSWORD_MINLENGTH } from '$lib/config.js'
+    import Input from '#lib/components/Input.svelte'
+    import PrimaryButton from '#lib/components/PrimaryButton.svelte'
+    import { PASSWORD_MINLENGTH } from '#lib/config.js'
 
     let { form } = $props()
 

@@ -1,12 +1,12 @@
 <script>
     import Carousel from './Carousel.svelte';
     import Install_Buttons from './Install_Buttons.svelte';
-    import { getScriptMetadata } from "$lib";
-    import { loadScriptSource } from "$lib/scriptLoader.js";
-    import { safeDecodeURIComponent } from "$lib/scriptSearch.js";
+    import { getScriptMetadata } from "#lib";
+    import { loadScriptSource } from "#lib/scriptLoader.js";
+    import { safeDecodeURIComponent } from "#lib/scriptSearch.js";
     import { untrack } from "svelte";
     import Details from './Details.svelte';
-    import { browser } from '$app/environment';
+    import { browser } from '$app/env';
 
     /**
      * @type {{ source_url?: string, content_hash?: string | null, collapseCode?: boolean, editMode?: boolean, onmetadata?: (metadata: { source_url: string, source: string, name: string, description: string }) => void }}

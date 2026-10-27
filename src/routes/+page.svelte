@@ -1,7 +1,7 @@
 <script>
-    import Details from "$lib/components/Details.svelte";
-    import Script from "$lib/components/Script.svelte";
-    import { createScriptSearchText, normalizeSearchText } from "$lib/scriptSearch.js";
+    import Details from "#lib/components/Details.svelte";
+    import Script from "#lib/components/Script.svelte";
+    import { createScriptSearchText, normalizeSearchText } from "#lib/scriptSearch.js";
 
     const { data } = $props();
 

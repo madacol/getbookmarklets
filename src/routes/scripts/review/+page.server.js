@@ -1,8 +1,8 @@
 import { fail } from "@sveltejs/kit";
-import { checkPermissions_MW } from "$lib/server/checkPermissions_MW";
-import { sql } from "$lib/server/db";
-import { getScriptSource } from "$lib";
-import { createScriptContentHash } from "$lib/server/scriptHash";
+import { checkPermissions_MW } from "#lib/server/checkPermissions_MW.js";
+import { sql } from "#lib/server/db.js";
+import { getScriptSource } from "#lib";
+import { createScriptContentHash } from "#lib/server/scriptHash.js";
 
 const SCRIPT_STATUSES = new Set(['needs_review', 'accepted', 'rejected']);
 

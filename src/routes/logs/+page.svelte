@@ -108,7 +108,7 @@
     return 'rt-slow';
   }
 
-  import { renderPath } from '$lib/renderPath.js';
+  import { renderPath } from '#lib/renderPath.js';
 
   /** @param {unknown} obj */
   function formatJson(obj) {

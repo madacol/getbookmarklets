@@ -1,5 +1,5 @@
 <script>
-    import Script from "$lib/components/Script.svelte";
+    import Script from "#lib/components/Script.svelte";
     import { onMount } from "svelte";
 
     let source_url = $state('');

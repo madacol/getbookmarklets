@@ -1,6 +1,6 @@
 <script>
-    import Input from '$lib/components/Input.svelte'
-    import PrimaryButton from '$lib/components/PrimaryButton.svelte'
+    import Input from '#lib/components/Input.svelte'
+    import PrimaryButton from '#lib/components/PrimaryButton.svelte'
 
     export let form
 </script>

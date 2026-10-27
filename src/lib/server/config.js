@@ -1,4 +1,4 @@
-import { env } from "$env/dynamic/private";
+import * as env from "$app/env/private";
 
 const NON_EXPIRING_COOKIE_EXPIRES_AT = new Date('9999-12-31T23:59:59.999Z');
 const DATABASE_URL = env.DATABASE_URL ?? "";

@@ -44,14 +44,14 @@ describe('review scripts route', () => {
             .mockResolvedValueOnce({ rows: otherScripts });
 
         vi.doMock('@sveltejs/kit', mockKitModule);
-        vi.doMock('$lib/server/checkPermissions_MW', () => ({
+        vi.doMock('#lib/server/checkPermissions_MW.js', () => ({
             /**
              * @param {string} _permission
              * @param {Function} handler
              */
             checkPermissions_MW: (_permission, handler) => handler
         }));
-        vi.doMock('$lib/server/db', () => ({ sql }));
+        vi.doMock('#lib/server/db.js', () => ({ sql }));
 
         const { load } = await import('./+page.server.js');
 
@@ -66,16 +66,16 @@ describe('review scripts route', () => {
         const createScriptContentHash = vi.fn().mockReturnValue('a'.repeat(64));
 
         vi.doMock('@sveltejs/kit', mockKitModule);
-        vi.doMock('$lib/server/checkPermissions_MW', () => ({
+        vi.doMock('#lib/server/checkPermissions_MW.js', () => ({
             /**
              * @param {string} _permission
              * @param {Function} handler
              */
             checkPermissions_MW: (_permission, handler) => handler
         }));
-        vi.doMock('$lib/server/db', () => ({ sql }));
-        vi.doMock('$lib', () => ({ getScriptSource }));
-        vi.doMock('$lib/server/scriptHash', () => ({ createScriptContentHash }));
+        vi.doMock('#lib/server/db.js', () => ({ sql }));
+        vi.doMock('#lib', () => ({ getScriptSource }));
+        vi.doMock('#lib/server/scriptHash.js', () => ({ createScriptContentHash }));
 
         const { actions } = await import('./+page.server.js');
         const result = await actions.accept(/** @type {any} */ ({
@@ -101,14 +101,14 @@ describe('review scripts route', () => {
         const sql = vi.fn().mockResolvedValue({ rows: [] });
 
         vi.doMock('@sveltejs/kit', mockKitModule);
-        vi.doMock('$lib/server/checkPermissions_MW', () => ({
+        vi.doMock('#lib/server/checkPermissions_MW.js', () => ({
             /**
              * @param {string} _permission
              * @param {Function} handler
              */
             checkPermissions_MW: (_permission, handler) => handler
         }));
-        vi.doMock('$lib/server/db', () => ({ sql }));
+        vi.doMock('#lib/server/db.js', () => ({ sql }));
 
         const { actions } = await import('./+page.server.js');
         const result = await actions.reject(/** @type {any} */ ({
@@ -129,16 +129,16 @@ describe('review scripts route', () => {
         const createScriptContentHash = vi.fn().mockReturnValue('b'.repeat(64));
 
         vi.doMock('@sveltejs/kit', mockKitModule);
-        vi.doMock('$lib/server/checkPermissions_MW', () => ({
+        vi.doMock('#lib/server/checkPermissions_MW.js', () => ({
             /**
              * @param {string} _permission
              * @param {Function} handler
              */
             checkPermissions_MW: (_permission, handler) => handler
         }));
-        vi.doMock('$lib/server/db', () => ({ sql }));
-        vi.doMock('$lib', () => ({ getScriptSource }));
-        vi.doMock('$lib/server/scriptHash', () => ({ createScriptContentHash }));
+        vi.doMock('#lib/server/db.js', () => ({ sql }));
+        vi.doMock('#lib', () => ({ getScriptSource }));
+        vi.doMock('#lib/server/scriptHash.js', () => ({ createScriptContentHash }));
 
         const { actions } = await import('./+page.server.js');
         const result = await actions.update(/** @type {any} */ ({
@@ -166,14 +166,14 @@ describe('review scripts route', () => {
         const sql = vi.fn().mockResolvedValue({ rows: [] });
 
         vi.doMock('@sveltejs/kit', mockKitModule);
-        vi.doMock('$lib/server/checkPermissions_MW', () => ({
+        vi.doMock('#lib/server/checkPermissions_MW.js', () => ({
             /**
              * @param {string} _permission
              * @param {Function} handler
              */
             checkPermissions_MW: (_permission, handler) => handler
         }));
-        vi.doMock('$lib/server/db', () => ({ sql }));
+        vi.doMock('#lib/server/db.js', () => ({ sql }));
 
         const { actions } = await import('./+page.server.js');
         const result = await actions.delete(/** @type {any} */ ({

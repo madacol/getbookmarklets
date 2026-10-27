@@ -1,12 +1,6 @@
-const pgliteHost = process.env.PGLITE_HOST || '127.0.0.1';
-const pglitePort = process.env.PGLITE_PORT || '55432';
-const pgliteDatabaseUrl = process.env.PLAYWRIGHT_DATABASE_URL || `postgresql://postgres:postgres@${pgliteHost}:${pglitePort}/postgres`;
-
 export const usePgliteForPlaywright = process.env.PLAYWRIGHT_USE_PGLITE !== '0';
 
-if (usePgliteForPlaywright) {
-	process.env.DATABASE_URL = pgliteDatabaseUrl;
-}
+if (usePgliteForPlaywright && (!process.env.PGLITE_SOCKET_DIR || !process.env.DATABASE_URL)) throw new Error('Use pnpm test:integration:pglite so the browser suite shares a private database socket');
 
 /** @type {import('@playwright/test').PlaywrightTestConfig} */
 const config = {
@@ -20,6 +14,10 @@ const config = {
 	testMatch: /(.+\.)?(test|spec)\.[jt]s/,
 	timeout: 10000,
 	use: {
+		launchOptions: {
+			executablePath: '/usr/bin/chromium',
+			chromiumSandbox: true,
+		},
 		screenshot: 'only-on-failure',
 		trace: 'retain-on-failure',
 	},
@@ -28,7 +26,7 @@ const config = {
 		{
 			name: 'logged in',
 			testDir: 'tests/logged in',
-			// dependencies: ['login'],
+			dependencies: ['login'],
 			use: {
 				storageState: 'tests/.auth/user.json',
 			}

@@ -1,4 +1,4 @@
-import { sql } from "$lib/server/db";
+import { sql } from "#lib/server/db.js";
 
 /** @type {import('./$types').RequestHandler} */
 export async function POST({ params }) {

@@ -1,8 +1,8 @@
-import { sql } from "$lib/server/db";
-import { rateLimit } from "$lib/server";
+import { sql } from "#lib/server/db.js";
+import { rateLimit } from "#lib/server/index.js";
 import { fail, redirect } from "@sveltejs/kit";
-import { getScriptSource, isURLInvalid } from "$lib";
-import { createScriptContentHash } from "$lib/server/scriptHash";
+import { getScriptSource, isURLInvalid } from "#lib";
+import { createScriptContentHash } from "#lib/server/scriptHash.js";
 
 /** @type {import('./$types').Actions} */
 export const actions = {

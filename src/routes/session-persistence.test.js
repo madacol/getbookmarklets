@@ -35,12 +35,10 @@ describe('session persistence', () => {
 	});
 
 	it('uses a non-expiring cookie expiration', async () => {
-		vi.doMock('$env/dynamic/private', () => ({
-			env: {
-				DATABASE_URL: 'postgres://example.test/db',
-				NODE_ENV: 'test',
-				DOMAIN: 'example.test'
-			}
+		vi.doMock('$app/env/private', () => ({
+			DATABASE_URL: 'postgres://example.test/db',
+			NODE_ENV: 'test',
+			DOMAIN: 'example.test'
 		}));
 
 		const { cookies_options } = await import('../lib/server/config.js');
@@ -65,9 +63,9 @@ describe('session persistence', () => {
 				verify: vi.fn().mockResolvedValue(true)
 			}
 		}));
-		vi.doMock('$lib/server/db', () => ({ sql }));
+		vi.doMock('#lib/server/db.js', () => ({ sql }));
 		vi.doMock('../lib/server/db.js', () => ({ sql }));
-		vi.doMock('$lib/server/config', () => ({ cookies_options }));
+		vi.doMock('#lib/server/config.js', () => ({ cookies_options }));
 		vi.doMock('../lib/server/config.js', () => ({ cookies_options }));
 		vi.doMock('@sveltejs/kit', mockKitModule);
 
@@ -102,10 +100,10 @@ describe('session persistence', () => {
 			}
 		}));
 		vi.doMock('../lib/server/db.js', () => ({ sql }));
-		vi.doMock('$lib/server/db', () => ({ sql }));
-		vi.doMock('$lib/server/config', () => ({ argon_options: {}, cookies_options }));
+		vi.doMock('#lib/server/db.js', () => ({ sql }));
+		vi.doMock('#lib/server/config.js', () => ({ argon_options: {}, cookies_options }));
 		vi.doMock('../lib/server/config.js', () => ({ argon_options: {}, cookies_options }));
-		vi.doMock('$lib/config', () => ({ PASSWORD_MINLENGTH: 1 }));
+		vi.doMock('#lib/config.js', () => ({ PASSWORD_MINLENGTH: 1 }));
 		vi.doMock('@sveltejs/kit', mockKitModule);
 
 		const { actions } = await import('./signup/+page.server.js');

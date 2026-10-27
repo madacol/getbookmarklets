@@ -1,9 +1,9 @@
 import argon2 from "argon2";
 import { sql } from "../../lib/server/db";
-import { argon_options, cookies_options } from "$lib/server/config";
+import { argon_options, cookies_options } from "#lib/server/config.js";
 import { redirect } from "@sveltejs/kit";
 import { fail } from "@sveltejs/kit";
-import { PASSWORD_MINLENGTH } from "$lib/config";
+import { PASSWORD_MINLENGTH } from "#lib/config.js";
 
 /** @type {import('./$types').Actions} */
 export const actions = {

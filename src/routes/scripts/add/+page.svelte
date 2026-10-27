@@ -1,10 +1,10 @@
 <script>
-    import PrimaryButton from '$lib/components/PrimaryButton.svelte';
-    import TextArea from '$lib/components/TextArea.svelte';
-    import Script from '$lib/components/Script.svelte';
-    import { debounce, isURLInvalid } from '$lib';
+    import PrimaryButton from '#lib/components/PrimaryButton.svelte';
+    import TextArea from '#lib/components/TextArea.svelte';
+    import Script from '#lib/components/Script.svelte';
+    import { debounce, isURLInvalid } from '#lib';
     import { onDestroy } from 'svelte';
-    import Details from '$lib/components/Details.svelte';
+    import Details from '#lib/components/Details.svelte';
 
     let { form } = $props();
     $effect(() => {

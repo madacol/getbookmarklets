@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { createScriptContentHash } from '$lib/server/scriptHash';
+import { createScriptContentHash } from '#lib/server/scriptHash.js';
 
 const mockKitModule = () => ({
     /**
@@ -46,9 +46,9 @@ describe('add script action', () => {
         const getScriptSource = vi.fn().mockResolvedValue(source);
 
         vi.doMock('@sveltejs/kit', mockKitModule);
-        vi.doMock('$lib/server/db', () => ({ sql }));
-        vi.doMock('$lib/server', () => ({ rateLimit: vi.fn().mockResolvedValue(false) }));
-        vi.doMock('$lib', () => ({
+        vi.doMock('#lib/server/db.js', () => ({ sql }));
+        vi.doMock('#lib/server/index.js', () => ({ rateLimit: vi.fn().mockResolvedValue(false) }));
+        vi.doMock('#lib', () => ({
             isURLInvalid: vi.fn().mockResolvedValue(false),
             getScriptSource
         }));

@@ -4,12 +4,14 @@
     "service": {
       "name": "getbookmarklets-local-production",
       "command": [
-        "/home/mada/.nvm/versions/node/v24.2.0/bin/node",
+        "/home/mada/.nvm/versions/node/v24.22.1/bin/node",
         "scripts/serve-local-production.js"
       ],
       "environment": {
         "PGLITE_DB": ".pglite/getbookmarklets-local",
-        "PGLITE_PORT": "55433"
+        "PGLITE_SOCKET_DIR": "/home/mada/.local/state/getbookmarklets-pglite/live",
+        "SVELTE_KIT_OUT_DIR": ".svelte-kit-security-20261027",
+        "PATH": "/home/mada/.nvm/versions/node/v24.22.1/bin:/home/mada/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
       }
     }
   }
