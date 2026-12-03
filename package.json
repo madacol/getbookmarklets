@@ -55,7 +55,7 @@
 		"#lib/*": "./src/lib/*"
 	},
 	"engines": {
-		"node": ">=24.x"
+		"node": "24.x"
 	},
 	"dependencies": {
 		"argon2": "^0.44.0",
