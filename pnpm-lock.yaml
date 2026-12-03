@@ -56,13 +56,13 @@ importers:
         version: 1.61.0
       '@sveltejs/adapter-auto':
         specifier: 8.0.0
-        version: 8.0.0(@sveltejs/kit@3.0.0(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2)))
+        version: 8.0.0(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2)))
       '@sveltejs/adapter-vercel':
-        specifier: 7.0.1
-        version: 7.0.1(@sveltejs/kit@3.0.0(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2)))(rollup@4.60.4)
+        specifier: 7.0.2
+        version: 7.0.2(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2)))(rollup@4.60.4)
       '@sveltejs/kit':
-        specifier: 3.0.0
-        version: 3.0.0(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2))
+        specifier: 3.1.1
+        version: 3.1.1(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2))
       '@sveltejs/vite-plugin-svelte':
         specifier: 7.3.1
         version: 7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2))
@@ -467,13 +467,13 @@ packages:
     peerDependencies:
       '@sveltejs/kit': ^3.0.0-next.0
 
-  '@sveltejs/adapter-vercel@7.0.1':
-    resolution: {integrity: sha512-BnIGkQACaEeiXYcC5idodcUylp9Jyyx9aHIb7sqcGWfj8X3nJ57y8abmhFuAkg3oipLhaEfRqwwNtbuVhEaLhQ==}
+  '@sveltejs/adapter-vercel@7.0.2':
+    resolution: {integrity: sha512-5pk92uA2y2bRf5OksP9sKeAYHKNEBClc9Ae+6KjUsIftqb0xW8UdlbIZSs4rMq8w5tv2KTjjI+iVN+hdH3vqBg==}
     peerDependencies:
       '@sveltejs/kit': ^3.0.0-next.0
 
-  '@sveltejs/kit@3.0.0':
-    resolution: {integrity: sha512-dmP6gjz41DAT7erONGW8FdTWjmsmOJ/SaWVEsuEc1MXDcpH6YV+Pt98biZFPuinH4LldJPmScxDqiHwCDLRCrg==}
+  '@sveltejs/kit@3.1.1':
+    resolution: {integrity: sha512-BiEMvekYXE9Gu/YhWJ/yJ0WDLH1PX/dmjuAeFp5rrtdmgdzkjt7DvimlSP+/U4tgposl7pkE20luHpcnc6BgRw==}
     engines: {node: '>=22.17'}
     hasBin: true
     peerDependencies:
@@ -1653,20 +1653,20 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/adapter-auto@8.0.0(@sveltejs/kit@3.0.0(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2)))':
+  '@sveltejs/adapter-auto@8.0.0(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2)))':
     dependencies:
-      '@sveltejs/kit': 3.0.0(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2))
+      '@sveltejs/kit': 3.1.1(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2))
 
-  '@sveltejs/adapter-vercel@7.0.1(@sveltejs/kit@3.0.0(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2)))(rollup@4.60.4)':
+  '@sveltejs/adapter-vercel@7.0.2(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2)))(rollup@4.60.4)':
     dependencies:
-      '@sveltejs/kit': 3.0.0(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2))
+      '@sveltejs/kit': 3.1.1(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2))
       '@vercel/nft': 1.11.0(rollup@4.60.4)
     transitivePeerDependencies:
       - encoding
       - rollup
       - supports-color
 
-  '@sveltejs/kit@3.0.0(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2))':
+  '@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3)(vite@8.1.6(@types/node@24.19.2)))(svelte@5.57.3)(typescript@6.0.3)(vite@8.1.6(@types/node@24.19.2))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
       '@standard-schema/spec': 1.1.0
